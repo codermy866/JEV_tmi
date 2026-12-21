@@ -1,0 +1,7 @@
+# Spatial OCT 96d916c
+Pilot 25, full 135. Main CSV outputs follow SPATIAL.md. Seeds and centers equally weighted. Full120 is the common full budget, not four separate runs. No hyperparameter search. No tracked edits. Additional checks and summaries are separate scripts. Run order check, audit and scan, pilot, verify_local.py pilot, full, verify_local.py full, extra_local.py. Extra interval summary fixed an off-by-one slice in local postprocessing before packaging. Original outputs unchanged.
+Archived hash-to-cache mapping and manifest SHA256 verified, original paths checked for existence and numbered order. No new hashing of original PNG contents or device timestamp verification. 18 redundant observations within 17 groups, retained. Six patients have repeated site numbers. Lag is index distance.
+extra_paired.csv uses center/class-stratified paired bootstrap on patient metrics. interval_effect.csv gives absolute logit shifts after deletion by interval length, not lesion annotations. All comparisons exploratory. No multiplicity correction. No private arrays included.
+
+## Reproduction
+Use the authorized archive and runtime described in tmi/SPATIAL.md. Run the helper scripts from tmi. Set JEV_OLD_PREFIX and JEV_NEW_PREFIX if archive image paths need relocation. audit_local.py regenerates private_colpo.npy and optionally checks JEV_REFERENCE_COLPO. Use a clean worktree. extra_local.py runs after full verification. CSV files here are unchanged aggregate exports.
