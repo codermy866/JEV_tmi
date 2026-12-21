@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+private*
+*.npz
+*.npy
+*.pt
+*.joblib
+*.csv
+*.log
+*.xlsx
+*.pdf
+*.png
+*.zip
+*.json
+.env*
+.venv/
