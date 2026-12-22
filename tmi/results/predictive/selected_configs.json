@@ -1,0 +1,4176 @@
+{
+  "enshi": {
+    "code": "2e6ec1b6cb546d465320ca2c302b0a5778b798338028061a08200e5cc1440ba0",
+    "selected": "trial5",
+    "challenger": "trial5",
+    "strong": "weighted",
+    "models": {
+      "prior": {
+        "config": null,
+        "threshold": [
+          0.12562690510272354,
+          0.12562690510272354,
+          0.12562690510272354
+        ],
+        "epochs": 0
+      },
+      "ABMIL": {
+        "config": null,
+        "threshold": [
+          0.15204656540872313,
+          0.10796891495476746,
+          0.10727886426923046
+        ],
+        "epochs": 0
+      },
+      "fullvar": {
+        "config": null,
+        "threshold": [
+          0.13858070248141421,
+          0.14300559809947844,
+          0.13498729922116384
+        ],
+        "epochs": 0
+      },
+      "fv50": {
+        "config": null,
+        "threshold": [
+          0.1558586260478245,
+          0.1579550115745338,
+          0.14822603249671817
+        ],
+        "epochs": 0
+      },
+      "weighted": {
+        "config": null,
+        "threshold": [
+          0.14490545948170339,
+          0.15865632272562832,
+          0.12405501376615506
+        ],
+        "epochs": 0
+      },
+      "oct": {
+        "config": null,
+        "threshold": [
+          0.19189385222253838,
+          0.13740306301810545,
+          0.2047901586723464
+        ],
+        "epochs": 0
+      },
+      "core": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11206450494155132,
+          0.0980273477834036,
+          0.11559723588378787
+        ],
+        "epochs": 3
+      },
+      "unconditioned": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "jepa",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16061804555473005,
+          0.14732408803579963,
+          0.16282162123372515
+        ],
+        "epochs": 5
+      },
+      "raw": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "raw"
+        },
+        "threshold": [
+          0.12648509659070545,
+          0.13436106317068539,
+          0.1640075755743618
+        ],
+        "epochs": 1
+      },
+      "residual_only": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "alone"
+        },
+        "threshold": [
+          0.1134703721716559,
+          0.1367974004289766,
+          0.13218690164337082
+        ],
+        "epochs": 3
+      },
+      "no_aux": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11053995944795299,
+          0.1094497921313846,
+          0.10570264632559498
+        ],
+        "epochs": 3
+      },
+      "predict_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "mean",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1323687883008323,
+          0.12837929661984185,
+          0.12561546643485913
+        ],
+        "epochs": 3
+      },
+      "predict_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "linear",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1343374943932812,
+          0.13038414007392005,
+          0.13134546665651392
+        ],
+        "epochs": 4
+      },
+      "predict_conv": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "conv",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13374347046086132,
+          0.15144864636130365,
+          0.1493161736925834
+        ],
+        "epochs": 4
+      },
+      "predict_masked": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "masked",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13479532461974897,
+          0.1685878984714341,
+          0.16102406339527692
+        ],
+        "epochs": 1
+      },
+      "head_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "linear",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09529808411235181,
+          0.1314414790022639,
+          0.10225899810803235
+        ],
+        "epochs": 3
+      },
+      "head_mlp": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "mlp",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13613408490649673,
+          0.11077931303153275,
+          0.09151641020245775
+        ],
+        "epochs": 3
+      },
+      "head_prototype": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "prototype",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11373941097058518,
+          0.13640314081595323,
+          0.13226237809820093
+        ],
+        "epochs": 3
+      },
+      "head_diag": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "diag",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09498275648714548,
+          0.1319468593444148,
+          0.11524760397217627
+        ],
+        "epochs": 5
+      },
+      "head_maha": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "maha",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08981114757550047,
+          0.10842745653502167,
+          0.09944040410340192
+        ],
+        "epochs": 4
+      },
+      "pool_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "mean",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10949302376095749,
+          0.11058368546121228,
+          0.12282791326353709
+        ],
+        "epochs": 4
+      },
+      "pool_max": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "max",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16410390114136103,
+          0.14456678022402975,
+          0.18405671079298233
+        ],
+        "epochs": 3
+      },
+      "pool_att": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "att",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.118030367009957,
+          0.11392628298778279,
+          0.12570857764758908
+        ],
+        "epochs": 2
+      },
+      "pool_top": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "top",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.15235959807636176,
+          0.125411846899973,
+          0.17175921121611415
+        ],
+        "epochs": 3
+      },
+      "pool_single": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11512073966948477,
+          0.11180669380751879,
+          0.11895944669988522
+        ],
+        "epochs": 5
+      },
+      "pool_sum": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "sum",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10425980832883636,
+          0.12772285243727702,
+          0.11156341388668704
+        ],
+        "epochs": 4
+      },
+      "pool_average": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "average",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11017573599212624,
+          0.11176751539169909,
+          0.11960015677929982
+        ],
+        "epochs": 5
+      },
+      "pool_corr": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "corr",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11393246852287511,
+          0.11851684509738285,
+          0.1192465103569691
+        ],
+        "epochs": 5
+      },
+      "pool_background": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "background",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07767391819530427,
+          0.10272416287825387,
+          0.12559711049943723
+        ],
+        "epochs": 3
+      },
+      "pool_random": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "random",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1114771178062492,
+          0.11403183819733528,
+          0.10905938849574938
+        ],
+        "epochs": 3
+      },
+      "pool_multi": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "multi",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09874277415984953,
+          0.11173897360398595,
+          0.1081939234406082
+        ],
+        "epochs": 3
+      },
+      "train_frozen": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "frozen",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10687840966460649,
+          0.1015238793521503,
+          0.11689304026626818
+        ],
+        "epochs": 4
+      },
+      "train_finetune": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "finetune",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.12302652573367066,
+          0.0954888666456375,
+          0.11288615068257846
+        ],
+        "epochs": 3
+      },
+      "train_ema": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "ema",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10176237431428062,
+          0.10952085332616734,
+          0.1052097062398636
+        ],
+        "epochs": 3
+      },
+      "loss_mse": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "mse",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11374791901851014,
+          0.11198832579492149,
+          0.10929490887632753
+        ],
+        "epochs": 3
+      },
+      "loss_cos": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "cos",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11211189070365347,
+          0.09796460906485577,
+          0.11376779732616864
+        ],
+        "epochs": 3
+      },
+      "mask_single": {
+        "config": {
+          "d": 128,
+          "mask": "single",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1126196361656856,
+          0.1138200914889853,
+          0.11245726414529679
+        ],
+        "epochs": 3
+      },
+      "mask_sparse": {
+        "config": {
+          "d": 128,
+          "mask": "sparse",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11187501841966742,
+          0.11201125541437028,
+          0.11082955947292795
+        ],
+        "epochs": 3
+      },
+      "trial5": {
+        "config": {
+          "d": 256,
+          "mask": "sparse",
+          "predict": "jepa",
+          "head": "maha",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.25,
+          "lr": 0.00042674451641193156,
+          "wd": 0.0005245124126498774,
+          "drop": 0.07579918546294531,
+          "batch": 32,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13943840115105924,
+          0.11781200927409083,
+          0.16318753330863117
+        ],
+        "epochs": 10
+      }
+    },
+    "pruned": {
+      "choice": "weighted",
+      "config": null,
+      "epochs": 10,
+      "thresholds": [
+        0.14490545948170339,
+        0.15865632272562832,
+        0.12405501376615506
+      ],
+      "code": "48c612cf3d9820488af861d800fa22529f9a7d3387a576b33190810a57611511"
+    }
+  },
+  "jingzhou": {
+    "code": "2e6ec1b6cb546d465320ca2c302b0a5778b798338028061a08200e5cc1440ba0",
+    "selected": "trial33",
+    "challenger": "trial33",
+    "strong": "fv50",
+    "models": {
+      "prior": {
+        "config": null,
+        "threshold": [
+          0.15034376297103516,
+          0.15034376297103516,
+          0.15034376297103516
+        ],
+        "epochs": 0
+      },
+      "ABMIL": {
+        "config": null,
+        "threshold": [
+          0.04689816049603374,
+          0.053125099533886416,
+          0.030110403703738776
+        ],
+        "epochs": 0
+      },
+      "fullvar": {
+        "config": null,
+        "threshold": [
+          0.11166554212017406,
+          0.11846009213997402,
+          0.1165190438786164
+        ],
+        "epochs": 0
+      },
+      "fv50": {
+        "config": null,
+        "threshold": [
+          0.14754654620146124,
+          0.14549666192674204,
+          0.15353389657015165
+        ],
+        "epochs": 0
+      },
+      "weighted": {
+        "config": null,
+        "threshold": [
+          0.11261070145990491,
+          0.10855527855176836,
+          0.09750591863353675
+        ],
+        "epochs": 0
+      },
+      "oct": {
+        "config": null,
+        "threshold": [
+          0.06496735388769882,
+          0.05920670482361804,
+          0.04579341781553876
+        ],
+        "epochs": 0
+      },
+      "core": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08942225408474322,
+          0.103092528216973,
+          0.11353581610227252
+        ],
+        "epochs": 3
+      },
+      "unconditioned": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "jepa",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.15507049001020226,
+          0.15430059063715681,
+          0.1496640934687152
+        ],
+        "epochs": 1
+      },
+      "raw": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "raw"
+        },
+        "threshold": [
+          0.14389130712608014,
+          0.16670115325387588,
+          0.14748236956798483
+        ],
+        "epochs": 3
+      },
+      "residual_only": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "alone"
+        },
+        "threshold": [
+          0.1079610161150769,
+          0.12696352903057526,
+          0.1422003088681918
+        ],
+        "epochs": 2
+      },
+      "no_aux": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08496148569570393,
+          0.10267367418001247,
+          0.11107626500820138
+        ],
+        "epochs": 3
+      },
+      "predict_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "mean",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.15494396951996098,
+          0.14922212047104796,
+          0.14999132588057543
+        ],
+        "epochs": 3
+      },
+      "predict_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "linear",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1524216827862302,
+          0.14821558756084655,
+          0.15702262474795284
+        ],
+        "epochs": 3
+      },
+      "predict_conv": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "conv",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.15552567903258105,
+          0.15400867783854982,
+          0.1562316877745658
+        ],
+        "epochs": 1
+      },
+      "predict_masked": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "masked",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.14767105260751212,
+          0.16669141644456748,
+          0.13895553781452336
+        ],
+        "epochs": 3
+      },
+      "head_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "linear",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09409342928649966,
+          0.12933495287611685,
+          0.09065522609166937
+        ],
+        "epochs": 3
+      },
+      "head_mlp": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "mlp",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11738259298503032,
+          0.12491848569671778,
+          0.11521199388734081
+        ],
+        "epochs": 1
+      },
+      "head_prototype": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "prototype",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10834962443761317,
+          0.1267245551384731,
+          0.14111590044077985
+        ],
+        "epochs": 2
+      },
+      "head_diag": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "diag",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07849696011723654,
+          0.08108616411836735,
+          0.09106429767118467
+        ],
+        "epochs": 1
+      },
+      "head_maha": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "maha",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06676480317419708,
+          0.07467008673667722,
+          0.05865569600978217
+        ],
+        "epochs": 3
+      },
+      "pool_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "mean",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10857558358941839,
+          0.11457973416565753,
+          0.12732940102307566
+        ],
+        "epochs": 3
+      },
+      "pool_max": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "max",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16157519900767037,
+          0.14585689951316963,
+          0.17058349697088765
+        ],
+        "epochs": 4
+      },
+      "pool_att": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "att",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11789169838882128,
+          0.1165105030574969,
+          0.1425106211684664
+        ],
+        "epochs": 2
+      },
+      "pool_top": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "top",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13815292666622425,
+          0.13146000261600854,
+          0.15853205307122412
+        ],
+        "epochs": 4
+      },
+      "pool_single": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1128482412779074,
+          0.11765918155547576,
+          0.12639850924785112
+        ],
+        "epochs": 3
+      },
+      "pool_sum": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "sum",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08431528459655765,
+          0.07759994080419076,
+          0.08849275719136117
+        ],
+        "epochs": 2
+      },
+      "pool_average": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "average",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11159938585420548,
+          0.11781089420562868,
+          0.12543610362368462
+        ],
+        "epochs": 3
+      },
+      "pool_corr": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "corr",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11260810455484892,
+          0.10494147800759653,
+          0.11515100499717275
+        ],
+        "epochs": 2
+      },
+      "pool_background": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "background",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.053284425424369154,
+          0.05651863237650132,
+          0.059169066621301815
+        ],
+        "epochs": 2
+      },
+      "pool_random": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "random",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.0891374609283862,
+          0.1031049623987044,
+          0.11542718558426424
+        ],
+        "epochs": 3
+      },
+      "pool_multi": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "multi",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07867457104632637,
+          0.07881613846260375,
+          0.08382433682643649
+        ],
+        "epochs": 2
+      },
+      "train_frozen": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "frozen",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1051583409918055,
+          0.10357694042282409,
+          0.10756141155009769
+        ],
+        "epochs": 3
+      },
+      "train_finetune": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "finetune",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10658007364199848,
+          0.10692008734517199,
+          0.13045517189082384
+        ],
+        "epochs": 2
+      },
+      "train_ema": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "ema",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09350105267552461,
+          0.10341523167687003,
+          0.10399340935119626
+        ],
+        "epochs": 3
+      },
+      "loss_mse": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "mse",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09408903966095132,
+          0.1048808271572965,
+          0.11605230640343393
+        ],
+        "epochs": 3
+      },
+      "loss_cos": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "cos",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09047107501705923,
+          0.10321344295828119,
+          0.11384755731682551
+        ],
+        "epochs": 3
+      },
+      "mask_single": {
+        "config": {
+          "d": 128,
+          "mask": "single",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09046216860133743,
+          0.10709651645603073,
+          0.11323791440945387
+        ],
+        "epochs": 3
+      },
+      "mask_sparse": {
+        "config": {
+          "d": 128,
+          "mask": "sparse",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08908147504248125,
+          0.10401953774170943,
+          0.11304162852896736
+        ],
+        "epochs": 3
+      },
+      "trial33": {
+        "config": {
+          "d": 256,
+          "mask": "block",
+          "predict": "conv",
+          "head": "mlp",
+          "pool": "sum",
+          "loss": "cos",
+          "train": "finetune",
+          "lam": 0.01,
+          "lr": 0.0001001297713415733,
+          "wd": 0.0069645526156453755,
+          "drop": 0.11872613814100333,
+          "batch": 32,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.12964657109151045,
+          0.13460489974368609,
+          0.10967962593613233
+        ],
+        "epochs": 7
+      }
+    },
+    "pruned": {
+      "choice": "fixed",
+      "config": {
+        "d": 256,
+        "mask": "block",
+        "predict": "conv",
+        "head": "mlp",
+        "pool": "sum",
+        "loss": "cos",
+        "train": "finetune",
+        "lam": 0.01,
+        "lr": 0.0001001297713415733,
+        "wd": 0.0069645526156453755,
+        "drop": 0.11872613814100333,
+        "batch": 32,
+        "signal": "residual"
+      },
+      "epochs": 7,
+      "thresholds": [
+        0.15239872196048,
+        0.12439581798750993,
+        0.14668125031739165
+      ],
+      "code": "48c612cf3d9820488af861d800fa22529f9a7d3387a576b33190810a57611511"
+    }
+  },
+  "shiyan": {
+    "code": "2e6ec1b6cb546d465320ca2c302b0a5778b798338028061a08200e5cc1440ba0",
+    "selected": "trial5",
+    "challenger": "trial5",
+    "strong": "fullvar",
+    "models": {
+      "prior": {
+        "config": null,
+        "threshold": [
+          0.15113248369528323,
+          0.15113248369528323,
+          0.15113248369528323
+        ],
+        "epochs": 0
+      },
+      "ABMIL": {
+        "config": null,
+        "threshold": [
+          0.06580303511091565,
+          0.05403134213255386,
+          0.060494854120071384
+        ],
+        "epochs": 0
+      },
+      "fullvar": {
+        "config": null,
+        "threshold": [
+          0.14984093845103233,
+          0.13858565485285343,
+          0.1668725325954189
+        ],
+        "epochs": 0
+      },
+      "fv50": {
+        "config": null,
+        "threshold": [
+          0.1733535042779239,
+          0.1622869574818331,
+          0.16992821488160878
+        ],
+        "epochs": 0
+      },
+      "weighted": {
+        "config": null,
+        "threshold": [
+          0.16221076898481318,
+          0.13028521813327804,
+          0.16496174431291927
+        ],
+        "epochs": 0
+      },
+      "oct": {
+        "config": null,
+        "threshold": [
+          0.0794935359148746,
+          0.06905726902240063,
+          0.07028543271753225
+        ],
+        "epochs": 0
+      },
+      "core": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10053168196835614,
+          0.09680278528901863,
+          0.10817241608226554
+        ],
+        "epochs": 5
+      },
+      "unconditioned": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "jepa",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16979644445741923,
+          0.1719817527191231,
+          0.16605535575246774
+        ],
+        "epochs": 5
+      },
+      "raw": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "raw"
+        },
+        "threshold": [
+          0.15370799004385288,
+          0.1753725973175269,
+          0.15478733719890425
+        ],
+        "epochs": 5
+      },
+      "residual_only": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "alone"
+        },
+        "threshold": [
+          0.11682835157671535,
+          0.11723683622032648,
+          0.14662388861910777
+        ],
+        "epochs": 4
+      },
+      "no_aux": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09808816072492273,
+          0.09307466898573606,
+          0.10611208588606787
+        ],
+        "epochs": 5
+      },
+      "predict_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "mean",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16167429839453124,
+          0.16291745103113645,
+          0.16068126593641846
+        ],
+        "epochs": 5
+      },
+      "predict_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "linear",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.17051732381316695,
+          0.15845856565310715,
+          0.1639335802972813
+        ],
+        "epochs": 5
+      },
+      "predict_conv": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "conv",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1733397700261024,
+          0.16136832272295107,
+          0.16500386850379567
+        ],
+        "epochs": 4
+      },
+      "predict_masked": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "masked",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1433986242995271,
+          0.17147644379402993,
+          0.1466485168146058
+        ],
+        "epochs": 5
+      },
+      "head_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "linear",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11210638479909336,
+          0.136067941829727,
+          0.11211355201435835
+        ],
+        "epochs": 3
+      },
+      "head_mlp": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "mlp",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13704374601289693,
+          0.13657142964673807,
+          0.12466485841547278
+        ],
+        "epochs": 1
+      },
+      "head_prototype": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "prototype",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11691703883544285,
+          0.12011170007647892,
+          0.14560211524314268
+        ],
+        "epochs": 4
+      },
+      "head_diag": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "diag",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08921536755083334,
+          0.09377932408531656,
+          0.09904434454776218
+        ],
+        "epochs": 5
+      },
+      "head_maha": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "maha",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09674905912628741,
+          0.09403605347990926,
+          0.10472576993369531
+        ],
+        "epochs": 5
+      },
+      "pool_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "mean",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.12378571983690065,
+          0.1329549227112457,
+          0.1294472714659763
+        ],
+        "epochs": 5
+      },
+      "pool_max": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "max",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.18078274308851813,
+          0.17269911317463774,
+          0.19795064751142855
+        ],
+        "epochs": 5
+      },
+      "pool_att": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "att",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13295611828701417,
+          0.13516998631630772,
+          0.1414332979388274
+        ],
+        "epochs": 3
+      },
+      "pool_top": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "top",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1610746383075176,
+          0.14577700222410306,
+          0.18231689754588765
+        ],
+        "epochs": 5
+      },
+      "pool_single": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.12345476203934148,
+          0.1337117632853829,
+          0.1381728276560778
+        ],
+        "epochs": 4
+      },
+      "pool_sum": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "sum",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09058806949144256,
+          0.0999320390615326,
+          0.10430971662724359
+        ],
+        "epochs": 5
+      },
+      "pool_average": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "average",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1238520131026378,
+          0.1329581109335225,
+          0.13290514262041958
+        ],
+        "epochs": 5
+      },
+      "pool_corr": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "corr",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11066721725416842,
+          0.12955449734413796,
+          0.13459426322078308
+        ],
+        "epochs": 5
+      },
+      "pool_background": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "background",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07435503610587987,
+          0.08145039440708327,
+          0.09389017509639457
+        ],
+        "epochs": 4
+      },
+      "pool_random": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "random",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.099766650602185,
+          0.09611426915684498,
+          0.10885056011924005
+        ],
+        "epochs": 5
+      },
+      "pool_multi": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "multi",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09192266596328438,
+          0.09752129840772696,
+          0.09894348212319112
+        ],
+        "epochs": 5
+      },
+      "train_frozen": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "frozen",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.11571516374118938,
+          0.11819635943556976,
+          0.11851694472834955
+        ],
+        "epochs": 4
+      },
+      "train_finetune": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "finetune",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10791246318884917,
+          0.10491521232249698,
+          0.11116542272481432
+        ],
+        "epochs": 5
+      },
+      "train_ema": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "ema",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10334829088417959,
+          0.09841453833105322,
+          0.11163054454241085
+        ],
+        "epochs": 5
+      },
+      "loss_mse": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "mse",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10351512846730931,
+          0.10274205231092617,
+          0.11116007526563336
+        ],
+        "epochs": 5
+      },
+      "loss_cos": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "cos",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10135359060562567,
+          0.0976266019779592,
+          0.1093479084324093
+        ],
+        "epochs": 5
+      },
+      "mask_single": {
+        "config": {
+          "d": 128,
+          "mask": "single",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09906238736091266,
+          0.09793494867026796,
+          0.1066974565249673
+        ],
+        "epochs": 5
+      },
+      "mask_sparse": {
+        "config": {
+          "d": 128,
+          "mask": "sparse",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10123721189128103,
+          0.09770652898437206,
+          0.10990018022170737
+        ],
+        "epochs": 5
+      },
+      "trial5": {
+        "config": {
+          "d": 256,
+          "mask": "sparse",
+          "predict": "jepa",
+          "head": "maha",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.25,
+          "lr": 0.00042674451641193156,
+          "wd": 0.0005245124126498774,
+          "drop": 0.07579918546294531,
+          "batch": 32,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13818067799520323,
+          0.10767305590188654,
+          0.1678924433353989
+        ],
+        "epochs": 9
+      }
+    },
+    "pruned": {
+      "choice": "fullvar",
+      "config": null,
+      "epochs": 9,
+      "thresholds": [
+        0.14984093845103233,
+        0.13858565485285343,
+        0.1668725325954189
+      ],
+      "code": "48c612cf3d9820488af861d800fa22529f9a7d3387a576b33190810a57611511"
+    }
+  },
+  "wuhan": {
+    "code": "2e6ec1b6cb546d465320ca2c302b0a5778b798338028061a08200e5cc1440ba0",
+    "selected": "trial33",
+    "challenger": "trial33",
+    "strong": "fullvar",
+    "models": {
+      "prior": {
+        "config": null,
+        "threshold": [
+          0.1143863453659145,
+          0.1143863453659145,
+          0.1143863453659145
+        ],
+        "epochs": 0
+      },
+      "ABMIL": {
+        "config": null,
+        "threshold": [
+          0.03805640070864779,
+          0.03856223216624876,
+          0.03254263997657626
+        ],
+        "epochs": 0
+      },
+      "fullvar": {
+        "config": null,
+        "threshold": [
+          0.10331793817393116,
+          0.09728957251535085,
+          0.08744677931807687
+        ],
+        "epochs": 0
+      },
+      "fv50": {
+        "config": null,
+        "threshold": [
+          0.11573487734656356,
+          0.10638678106007579,
+          0.11162302604440769
+        ],
+        "epochs": 0
+      },
+      "weighted": {
+        "config": null,
+        "threshold": [
+          0.08917298864774129,
+          0.09074068069134086,
+          0.07583652147897212
+        ],
+        "epochs": 0
+      },
+      "oct": {
+        "config": null,
+        "threshold": [
+          0.042750444222618256,
+          0.03978510316782562,
+          0.039129247721690595
+        ],
+        "epochs": 0
+      },
+      "core": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06119674646909007,
+          0.07404823737051493,
+          0.06756828819523125
+        ],
+        "epochs": 2
+      },
+      "unconditioned": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "jepa",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10290230100782646,
+          0.10978371457630776,
+          0.10550402934248242
+        ],
+        "epochs": 3
+      },
+      "raw": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "raw"
+        },
+        "threshold": [
+          0.09327236717402494,
+          0.12266350517421623,
+          0.0940864384879647
+        ],
+        "epochs": 5
+      },
+      "residual_only": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "alone"
+        },
+        "threshold": [
+          0.07120747317874063,
+          0.0806765294313773,
+          0.09454158507883596
+        ],
+        "epochs": 1
+      },
+      "no_aux": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.05772483022679052,
+          0.06304701403797805,
+          0.06264969728309816
+        ],
+        "epochs": 3
+      },
+      "predict_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "mean",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10046907035527182,
+          0.10007256821291614,
+          0.0996775002661143
+        ],
+        "epochs": 5
+      },
+      "predict_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "linear",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10062340960639604,
+          0.09906568559698185,
+          0.10304447949633029
+        ],
+        "epochs": 5
+      },
+      "predict_conv": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "conv",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10140189589198406,
+          0.10857546821046508,
+          0.10528262948034516
+        ],
+        "epochs": 4
+      },
+      "predict_masked": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "masked",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.08887057004998922,
+          0.12945812634388398,
+          0.09307491049004264
+        ],
+        "epochs": 3
+      },
+      "head_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "linear",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.061756547361605144,
+          0.0837634394747987,
+          0.06381551056799654
+        ],
+        "epochs": 2
+      },
+      "head_mlp": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "mlp",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.061457641664891434,
+          0.07410562011518125,
+          0.07477509012883898
+        ],
+        "epochs": 1
+      },
+      "head_prototype": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "prototype",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07026471473235378,
+          0.0805354610985388,
+          0.09334770582646212
+        ],
+        "epochs": 2
+      },
+      "head_diag": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "diag",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.04964640632167755,
+          0.05364001405241349,
+          0.05597957131548188
+        ],
+        "epochs": 4
+      },
+      "head_maha": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "maha",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.05444684934471908,
+          0.044511104214476675,
+          0.04437633691930078
+        ],
+        "epochs": 2
+      },
+      "pool_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "mean",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07671290982470752,
+          0.07706582442439729,
+          0.082857617901812
+        ],
+        "epochs": 4
+      },
+      "pool_max": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "max",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09925158728765472,
+          0.11935827306901568,
+          0.1106723092948946
+        ],
+        "epochs": 3
+      },
+      "pool_att": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "att",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07889020590464342,
+          0.07783313784527493,
+          0.08749091013094086
+        ],
+        "epochs": 4
+      },
+      "pool_top": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "top",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.09003090032015101,
+          0.09923193678226613,
+          0.09807246928682407
+        ],
+        "epochs": 2
+      },
+      "pool_single": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07765864963025833,
+          0.07781445301957779,
+          0.08319099892526291
+        ],
+        "epochs": 4
+      },
+      "pool_sum": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "sum",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.05358962828670373,
+          0.05563161371689932,
+          0.056081285175877134
+        ],
+        "epochs": 2
+      },
+      "pool_average": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "average",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.07728257112915607,
+          0.07459490399208206,
+          0.08325069908941968
+        ],
+        "epochs": 4
+      },
+      "pool_corr": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "corr",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.0685381323027722,
+          0.08097279009423786,
+          0.07569010777307272
+        ],
+        "epochs": 3
+      },
+      "pool_background": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "background",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.04195768513663778,
+          0.03732824099095727,
+          0.035258045782413164
+        ],
+        "epochs": 3
+      },
+      "pool_random": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "random",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06254166809271292,
+          0.06551201859156644,
+          0.06597918816592661
+        ],
+        "epochs": 3
+      },
+      "pool_multi": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "multi",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.05203469630759986,
+          0.05372385127486584,
+          0.05477619704275089
+        ],
+        "epochs": 3
+      },
+      "train_frozen": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "frozen",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06774664067250456,
+          0.0692734854705595,
+          0.07449940419788068
+        ],
+        "epochs": 5
+      },
+      "train_finetune": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "finetune",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06456291600974816,
+          0.06374495435606055,
+          0.07745105522501339
+        ],
+        "epochs": 3
+      },
+      "train_ema": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "ema",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.061489141576380496,
+          0.06271231121104359,
+          0.06896554416045159
+        ],
+        "epochs": 3
+      },
+      "loss_mse": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "mse",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06375931311239598,
+          0.07611829099875439,
+          0.07137949168530938
+        ],
+        "epochs": 3
+      },
+      "loss_cos": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "cos",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.061613127929248876,
+          0.06617890815264217,
+          0.06812201392330376
+        ],
+        "epochs": 3
+      },
+      "mask_single": {
+        "config": {
+          "d": 128,
+          "mask": "single",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06162574207673074,
+          0.07271614711957163,
+          0.06810869620124901
+        ],
+        "epochs": 2
+      },
+      "mask_sparse": {
+        "config": {
+          "d": 128,
+          "mask": "sparse",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.06309636788923154,
+          0.07306635428491841,
+          0.06800964578211427
+        ],
+        "epochs": 2
+      },
+      "trial33": {
+        "config": {
+          "d": 256,
+          "mask": "block",
+          "predict": "conv",
+          "head": "mlp",
+          "pool": "sum",
+          "loss": "cos",
+          "train": "finetune",
+          "lam": 0.01,
+          "lr": 0.0001001297713415733,
+          "wd": 0.0069645526156453755,
+          "drop": 0.11872613814100333,
+          "batch": 32,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.10963351363661553,
+          0.089261369597019,
+          0.1024908423105102
+        ],
+        "epochs": 4
+      }
+    },
+    "pruned": {
+      "choice": "fullvar",
+      "config": null,
+      "epochs": 4,
+      "thresholds": [
+        0.10331793817393116,
+        0.09728957251535085,
+        0.08744677931807687
+      ],
+      "code": "48c612cf3d9820488af861d800fa22529f9a7d3387a576b33190810a57611511"
+    }
+  },
+  "xiangyang": {
+    "code": "2e6ec1b6cb546d465320ca2c302b0a5778b798338028061a08200e5cc1440ba0",
+    "selected": "trial3",
+    "challenger": "trial3",
+    "strong": "fv50",
+    "models": {
+      "prior": {
+        "config": null,
+        "threshold": [
+          0.23645580475350017,
+          0.23645580475350017,
+          0.23645580475350017
+        ],
+        "epochs": 0
+      },
+      "ABMIL": {
+        "config": null,
+        "threshold": [
+          0.137573930662873,
+          0.1255662824111105,
+          0.11114040703292581
+        ],
+        "epochs": 0
+      },
+      "fullvar": {
+        "config": null,
+        "threshold": [
+          0.19661844191668013,
+          0.20898230068078003,
+          0.15321000975170446
+        ],
+        "epochs": 0
+      },
+      "fv50": {
+        "config": null,
+        "threshold": [
+          0.23812264246684114,
+          0.23254989673884527,
+          0.21597277594879372
+        ],
+        "epochs": 0
+      },
+      "weighted": {
+        "config": null,
+        "threshold": [
+          0.1659624188103648,
+          0.17042243365912876,
+          0.14582317519252122
+        ],
+        "epochs": 0
+      },
+      "oct": {
+        "config": null,
+        "threshold": [
+          0.120680743051103,
+          0.08916268719864147,
+          0.08710459904308918
+        ],
+        "epochs": 0
+      },
+      "core": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19786781969448522,
+          0.19815071892645872,
+          0.2397517644027011
+        ],
+        "epochs": 2
+      },
+      "unconditioned": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "jepa",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.25563286031362376,
+          0.2566598769537044,
+          0.25880008219524464
+        ],
+        "epochs": 2
+      },
+      "raw": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "raw"
+        },
+        "threshold": [
+          0.253950095769171,
+          0.21929127516095054,
+          0.2558358416084059
+        ],
+        "epochs": 2
+      },
+      "residual_only": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "alone"
+        },
+        "threshold": [
+          0.21152247371030866,
+          0.2343015139801405,
+          0.24105606089911324
+        ],
+        "epochs": 4
+      },
+      "no_aux": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2128225330206149,
+          0.19737009804550376,
+          0.23932020088527003
+        ],
+        "epochs": 2
+      },
+      "predict_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "mean",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2542175762807391,
+          0.24850096938947677,
+          0.2570428582129699
+        ],
+        "epochs": 3
+      },
+      "predict_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "linear",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2478495289616562,
+          0.24706690936600775,
+          0.25150115713591564
+        ],
+        "epochs": 4
+      },
+      "predict_conv": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "conv",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2535405257465436,
+          0.2596653722543695,
+          0.26788540245071496
+        ],
+        "epochs": 3
+      },
+      "predict_masked": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "masked",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2443675835880587,
+          0.2336879546511897,
+          0.240305601682734
+        ],
+        "epochs": 2
+      },
+      "head_linear": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "linear",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1703780288999164,
+          0.1785678984428137,
+          0.16427259664832924
+        ],
+        "epochs": 3
+      },
+      "head_mlp": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "mlp",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.21479110472446283,
+          0.195948027505278,
+          0.20217411056596502
+        ],
+        "epochs": 2
+      },
+      "head_prototype": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "prototype",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.21370496545897205,
+          0.21980227305715402,
+          0.2408490005482983
+        ],
+        "epochs": 4
+      },
+      "head_diag": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "diag",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1670210647378849,
+          0.14559720661798262,
+          0.21733291803769936
+        ],
+        "epochs": 2
+      },
+      "head_maha": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "maha",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1362026954251884,
+          0.12021705180805013,
+          0.12502844556178425
+        ],
+        "epochs": 4
+      },
+      "pool_mean": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "mean",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19948553152775092,
+          0.2025220222058212,
+          0.22033609856866782
+        ],
+        "epochs": 4
+      },
+      "pool_max": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "max",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.3094265212454286,
+          0.27949859937253035,
+          0.35184352797901
+        ],
+        "epochs": 4
+      },
+      "pool_att": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "att",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.22814657267685312,
+          0.21934197518612028,
+          0.22922676021697877
+        ],
+        "epochs": 3
+      },
+      "pool_top": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "top",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2725154221295895,
+          0.2767774053248887,
+          0.27638152539429756
+        ],
+        "epochs": 4
+      },
+      "pool_single": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "single",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.20816014379038889,
+          0.21587561862471427,
+          0.22580845937940108
+        ],
+        "epochs": 3
+      },
+      "pool_sum": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "sum",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1628603150117741,
+          0.15686026079639037,
+          0.19633243579790777
+        ],
+        "epochs": 3
+      },
+      "pool_average": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "average",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.20539434182388297,
+          0.2121450656513124,
+          0.22464828742099147
+        ],
+        "epochs": 3
+      },
+      "pool_corr": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "corr",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.20885350959903062,
+          0.21136137654832393,
+          0.22040227249714694
+        ],
+        "epochs": 3
+      },
+      "pool_background": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "background",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.13638926738520463,
+          0.11918494991510278,
+          0.1560254194130275
+        ],
+        "epochs": 4
+      },
+      "pool_random": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "random",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19533161425215448,
+          0.19766170568208807,
+          0.2229999956039353
+        ],
+        "epochs": 2
+      },
+      "pool_multi": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "multi",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.16433147326164502,
+          0.1530999255215641,
+          0.2104215551625949
+        ],
+        "epochs": 3
+      },
+      "train_frozen": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "frozen",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19841536022955253,
+          0.18347031247302817,
+          0.2401543834123599
+        ],
+        "epochs": 2
+      },
+      "train_finetune": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "finetune",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.20494457699095472,
+          0.19641331067292303,
+          0.2118538347338475
+        ],
+        "epochs": 3
+      },
+      "train_ema": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "ema",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19612288784441412,
+          0.19550776449064772,
+          0.23091252250199396
+        ],
+        "epochs": 2
+      },
+      "loss_mse": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "mse",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1976625375292218,
+          0.19813581293288127,
+          0.24084662475774127
+        ],
+        "epochs": 2
+      },
+      "loss_cos": {
+        "config": {
+          "d": 128,
+          "mask": "block",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "cos",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19854560859621231,
+          0.19761310392265158,
+          0.23972421390167872
+        ],
+        "epochs": 2
+      },
+      "mask_single": {
+        "config": {
+          "d": 128,
+          "mask": "single",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.19593997027721757,
+          0.1995802748198343,
+          0.2188191130504535
+        ],
+        "epochs": 2
+      },
+      "mask_sparse": {
+        "config": {
+          "d": 128,
+          "mask": "sparse",
+          "predict": "patient",
+          "head": "energy",
+          "pool": "norm",
+          "loss": "smooth",
+          "train": "joint",
+          "lam": 0.1,
+          "lr": 0.00012,
+          "wd": 0.02,
+          "drop": 0.1,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.1977090306345095,
+          0.20264794753306414,
+          0.23290067716272003
+        ],
+        "epochs": 2
+      },
+      "trial3": {
+        "config": {
+          "d": 256,
+          "mask": "block",
+          "predict": "conv",
+          "head": "prototype",
+          "pool": "att",
+          "loss": "cos",
+          "train": "finetune",
+          "lam": 0.05,
+          "lr": 0.0003141209991000394,
+          "wd": 0.0018450742501524321,
+          "drop": 0.30717917182826593,
+          "batch": 64,
+          "signal": "residual"
+        },
+        "threshold": [
+          0.2733588710547411,
+          0.258990816124222,
+          0.26402919848228096
+        ],
+        "epochs": 5
+      }
+    },
+    "pruned": {
+      "choice": "fv50",
+      "config": null,
+      "epochs": 5,
+      "thresholds": [
+        0.23812264246684114,
+        0.23254989673884527,
+        0.21597277594879372
+      ],
+      "code": "48c612cf3d9820488af861d800fa22529f9a7d3387a576b33190810a57611511"
+    }
+  }
+}
