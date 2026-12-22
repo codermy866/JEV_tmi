@@ -1,0 +1,5 @@
+device,sign,gradcheck
+cpu,-1,True
+cpu,1,True
+cuda,-1,True
+cuda,1,True
