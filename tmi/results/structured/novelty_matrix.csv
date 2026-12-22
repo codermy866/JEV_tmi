@@ -1,0 +1,7 @@
+candidate,nearest,reference_operation,study_change,critical_control,falsifier
+FullVar,Jacobian penalty,gradient squared,120 times squared within-site projected gradient,identity and parameter gradient,none as a new algorithm
+I,Targeted Jacobian,anisotropic quadratic form,within-site derivative and source paired rendering covariance,random and isospectral rotation,no stable advantage over rotation
+I,ASMIL,attention distillation,penalize decision change rather than attention discrepancy,entropy and unprojected gradient,logit attenuation explains change
+II,ReconBoost,modality discrepancy,cross-fitted risk kernel on positive-negative pairs,ordinary and shuffled risks,no better near-risk ordering
+II,Covariate-adjusted ROC,conditional performance,train a Gaussian-weighted surrogate,clinical matching and center restriction,no incremental discrimination
+III,AdAUC and APR,adversarial ranking,conditional margin reduced by two projected support functions,unit and rotated covariance plus matched gradients,no joint improvement

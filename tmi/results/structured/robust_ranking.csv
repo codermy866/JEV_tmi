@@ -1,0 +1,6 @@
+outer,status,direction,conditional
+enshi,stopped,True,False
+jingzhou,stopped,False,False
+shiyan,stopped,True,False
+wuhan,stopped,True,False
+xiangyang,stopped,False,False

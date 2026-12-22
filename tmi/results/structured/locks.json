@@ -1,0 +1,112 @@
+{
+  "enshi": {
+    "direction": "shrink",
+    "pair": "cond05",
+    "I": true,
+    "II": false,
+    "III": false,
+    "selected": "fv50",
+    "scale": {
+      "scale": 0.5,
+      "temp": 3.0,
+      "match": 0.3
+    },
+    "top_I": [
+      "shrink",
+      "empirical"
+    ],
+    "top_II": [
+      "cond05",
+      "cond20"
+    ],
+    "feature_gain": 0.0506698734721559
+  },
+  "jingzhou": {
+    "direction": "shrink",
+    "pair": "cond05",
+    "I": false,
+    "II": false,
+    "III": false,
+    "selected": "fv50",
+    "scale": {
+      "scale": 0.2,
+      "temp": 3.0,
+      "match": 0.3
+    },
+    "top_I": [
+      "empirical",
+      "shrink"
+    ],
+    "top_II": [
+      "cond50",
+      "cond05"
+    ],
+    "feature_gain": 0.005292012682718172
+  },
+  "shiyan": {
+    "direction": "empirical",
+    "pair": "cond05",
+    "I": true,
+    "II": false,
+    "III": false,
+    "selected": "fv50",
+    "scale": {
+      "scale": 0.5,
+      "temp": 2.0,
+      "match": 0.3
+    },
+    "top_I": [
+      "empirical",
+      "shrink"
+    ],
+    "top_II": [
+      "cond05",
+      "cond20"
+    ],
+    "feature_gain": 0.025409729872227782
+  },
+  "wuhan": {
+    "direction": "empirical",
+    "pair": "cond05",
+    "I": true,
+    "II": false,
+    "III": false,
+    "selected": "empirical",
+    "scale": {
+      "scale": 0.3,
+      "temp": 1.5,
+      "match": 0.2
+    },
+    "top_I": [
+      "empirical",
+      "shrink"
+    ],
+    "top_II": [
+      "cond05",
+      "cond20"
+    ],
+    "feature_gain": 0.0
+  },
+  "xiangyang": {
+    "direction": "shrink",
+    "pair": "cond05",
+    "I": false,
+    "II": false,
+    "III": false,
+    "selected": "fv50",
+    "scale": {
+      "scale": 0.1,
+      "temp": 3.0,
+      "match": 0.3
+    },
+    "top_I": [
+      "shrink",
+      "empirical"
+    ],
+    "top_II": [
+      "cond05",
+      "cond20"
+    ],
+    "feature_gain": 0.030088468666975565
+  }
+}
