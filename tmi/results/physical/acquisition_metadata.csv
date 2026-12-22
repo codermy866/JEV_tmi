@@ -1,0 +1,6 @@
+center,width_min,width_max,height_min,height_max,bytes_png,frames,with_png_tags,retained_area,spacing,speed,direction,flattening
+enshi,1200,1200,661,661,81494069646,48480,0,0.4217317708333333,unknown,unknown,file_index_only,unknown
+jingzhou,1200,1200,761,761,14731125046,8400,0,0.48553385416666667,unknown,unknown,file_index_only,unknown
+shiyan,1200,1200,661,661,14815463456,9240,0,0.4217317708333333,unknown,unknown,file_index_only,unknown
+wuhan,1200,1200,710,810,21393895605,10680,0,0.5046099602059927,unknown,unknown,file_index_only,unknown
+xiangyang,1200,1200,611,611,60098069542,41280,0,0.38983072916666656,unknown,unknown,file_index_only,unknown
