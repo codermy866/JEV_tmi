@@ -1,0 +1,16 @@
+tag,available_fits,planned_fits
+jev,360,360
+resnet50A,150,150
+resnet50B,150,150
+convnext_tinyA,150,150
+convnext_tinyB,150,150
+vit_b_16A,150,150
+towerA,150,150
+projectedA,150,150
+dinov2A,150,150
+dinov2B,150,150
+mirageA,150,150
+mirageB,150,150
+visionfmA,150,150
+visionfmB,150,150
+bare,150,150
