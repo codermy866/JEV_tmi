@@ -1,10 +1,13 @@
-"""Fixed outer comparisons. Source-fitted offsets. No outer model selection."""
+"""Opt-in from tmi/: python native_mil.py projectedA si_fullvar kl_spatial kl_spatial_si
+Controls: kl_identity kl_site kl_shuffled global_matched random_fullvar
+Fixed outer comparisons. Source-fitted offsets. No outer model selection."""
 import os,sys,time,copy
 from pathlib import Path
 import numpy as np
 import torch as t
 from torch import nn
 from torch.nn import functional as F
+from sampling_operator import METHODS, SamplingHead, cache_root
 import structured_base as b
 import site_budget as s
 from structured_features import MoE
@@ -17,6 +20,7 @@ class MIL(b.Net):
     def __init__(self,d,m):
         super().__init__(d)
         self.m=m
+        if m in METHODS:self.sampling=SamplingHead(m)
         if m=='MAMMOTH':self.proj[0]=MoE()
         if m=='DSMIL':
             self.query=nn.Linear(256,64)
@@ -47,7 +51,8 @@ class MIL(b.Net):
         a=self.att(h).squeeze(-1)
         flat=h.flatten(1,2)
         reg=0.
-        if m=='TransMIL':z=self.trans(self,flat).flatten()
+        if m in METHODS:z,reg=self.sampling(a,v)
+        elif m=='TransMIL':z=self.trans(self,flat).flatten()
         elif m=='max':z=v.flatten(1).amax(1)
         elif m=='DSMIL':
             q=self.query(flat)
@@ -87,7 +92,8 @@ class MIL(b.Net):
         return offset+z,reg
 
 def fit(x,tr,te,offset,c,seed,m,tag):
-    dest=root/f'{tag}_{c}_{seed}_{m}.npz'
+    dest=cache_root(root,m)/f'{tag}_{c}_{seed}_{m}.npz'
+    dest.parent.mkdir(exist_ok=True)
     if dest.exists():
         with np.load(dest) as f:assert np.array_equal(te,f['ids']) and np.isfinite(f['z']).all()
         return

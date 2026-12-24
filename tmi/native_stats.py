@@ -67,11 +67,12 @@ def archive():
     centers.to_csv(out/'adapter_centers.csv',index=False)
     paired([('adapted','base'),('adapted_linear','base_linear')],summary,boot).to_csv(out/'adapter_pairs.csv',index=False)
 def read(tag,m):
+    from sampling_operator import cache_root
     z=np.full((3,984),np.nan)
     budget=[]
     for c in b.centers:
         for j,seed in enumerate(s.SEEDS):
-            with np.load(root/f'{tag}_{c}_{seed}_{m}.npz') as f:
+            with np.load(cache_root(root,m)/f'{tag}_{c}_{seed}_{m}.npz') as f:
                 i=f['ids']
                 np.testing.assert_array_equal(i,np.flatnonzero(b.groups==c))
                 z[j,i]=f['z']
