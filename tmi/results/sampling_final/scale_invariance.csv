@@ -1,0 +1,11 @@
+method,scale,max_diff
+kl_spatial_si,0.01,5.364418029785156e-07
+kl_spatial_si,0.1,2.980232238769531e-07
+kl_spatial_si,1.0,0.0
+kl_spatial_si,10.0,2.980232238769531e-07
+kl_spatial_si,100.0,4.76837158203125e-07
+si_fullvar,0.01,2.980232238769531e-07
+si_fullvar,0.1,2.980232238769531e-07
+si_fullvar,1.0,0.0
+si_fullvar,10.0,3.5762786865234375e-07
+si_fullvar,100.0,2.980232238769531e-07

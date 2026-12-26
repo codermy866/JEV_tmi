@@ -1,0 +1,8 @@
+hypothesis,comparison,estimate,holm,assessment
+scale_normalization_improves_auc,SI_minus_FullVar,-0.02966235,0.019598,worse
+covariance_improves_auc,KL_minus_FullVar,-0.054052,0.0034,worse
+combined_improves_auc,joint_minus_FullVar,-0.028978,0.033797,worse
+synergy,interaction,0.00086545,1,unsupported
+spatial_order,KL_minus_shuffled,-0.00038059,1,unsupported
+site_necessity,FullVar_minus_dynamic_random,0.00867291,1,unsupported
+repeated_sampling_benefit,FullVar_minus_joint_extra_NLL,-0.00127993,0.057194,unsupported

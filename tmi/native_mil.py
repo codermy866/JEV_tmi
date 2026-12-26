@@ -1,6 +1,7 @@
 """Opt-in from tmi/: python native_mil.py projectedA si_fullvar kl_spatial kl_spatial_si
 Controls: kl_identity kl_site kl_shuffled global_matched random_fullvar
 Fixed outer comparisons. Source-fitted offsets. No outer model selection."""
+import sampling_extra as ex,hashlib,subprocess
 import os,sys,time,copy
 from pathlib import Path
 import numpy as np
@@ -20,6 +21,7 @@ class MIL(b.Net):
     def __init__(self,d,m):
         super().__init__(d)
         self.m=m
+        if m in ex.EXTRA:ex.setup(self,m)
         if m in METHODS:self.sampling=SamplingHead(m)
         if m=='MAMMOTH':self.proj[0]=MoE()
         if m=='DSMIL':
@@ -51,7 +53,8 @@ class MIL(b.Net):
         a=self.att(h).squeeze(-1)
         flat=h.flatten(1,2)
         reg=0.
-        if m in METHODS:z,reg=self.sampling(a,v)
+        if m in ex.EXTRA:z,reg=ex.extra(self,m,a,v,x)
+        elif m in METHODS:z,reg=self.sampling(a,v)
         elif m=='TransMIL':z=self.trans(self,flat).flatten()
         elif m=='max':z=v.flatten(1).amax(1)
         elif m=='DSMIL':
@@ -94,8 +97,10 @@ class MIL(b.Net):
 def fit(x,tr,te,offset,c,seed,m,tag):
     dest=cache_root(root,m)/f'{tag}_{c}_{seed}_{m}.npz'
     dest.parent.mkdir(exist_ok=True)
+    version=hashlib.sha256(b''.join(Path(f).read_bytes() for f in ['native_mil.py','sampling_operator.py','sampling_extra.py','structured_base.py','site_budget.py','jev_interval.py','study.py'])+Path('private/logs/hash').read_bytes()+tr.tobytes()+te.tobytes()+b.y.tobytes()+dest.name.encode()+os.environ['SF_BASE'].encode()).hexdigest()
+    print('START',dest.name,os.getpid(),flush=True)
     if dest.exists():
-        with np.load(dest) as f:assert np.array_equal(te,f['ids']) and np.isfinite(f['z']).all()
+        with np.load(dest) as f:assert str(f['version'])==version and len(f['z'])==len(te) and np.array_equal(te,f['ids']) and np.isfinite(f['z']).all()
         return
     t.manual_seed(seed)
     rng=np.random.default_rng(seed)
@@ -107,7 +112,7 @@ def fit(x,tr,te,offset,c,seed,m,tag):
     y=t.tensor(b.y,dtype=t.float32,device='cuda')
     t.cuda.synchronize()
     start=time.time()
-    losses=[]
+    norms=[];losses=[]
     for ep in range(20):
         net.epoch=ep
         ids=rng.permutation(tr)
@@ -118,8 +123,10 @@ def fit(x,tr,te,offset,c,seed,m,tag):
             losses.append(loss.detach())
             opt.zero_grad(set_to_none=True)
             loss.backward()
+            norms.append(t.stack([p.grad.detach().norm() for p in net.parameters() if p.grad is not None]).norm())
             opt.step()
     assert t.isfinite(t.stack(losses)).all()
+    assert t.isfinite(t.stack(norms)).all()
     train=time.time()-start
     net.eval()
     t.cuda.reset_peak_memory_stats()
@@ -127,8 +134,14 @@ def fit(x,tr,te,offset,c,seed,m,tag):
     with t.no_grad():
         z=t.cat([net(x[i],y[i],offset[i],g)[0] for i in np.array_split(te,4)]).cpu().numpy()
     assert np.isfinite(z).all()
+    elapsed=time.time()-start
+    info={}
+    if tag.startswith('projectedA_') and m not in extra+['ACMIL','DGRMIL','RRTMIL']:
+        with t.no_grad():
+            h=net.proj(x[te])
+            info=dict(a=net.att(h).squeeze(-1).cpu().numpy(),v=net.value(h).squeeze(-1).cpu().numpy(),off=offset[te].cpu().numpy())
     tmp=dest.with_suffix('.tmp.npz')
-    np.savez(tmp,z=z,ids=te,train=train,infer=time.time()-start,mem=t.cuda.max_memory_allocated()/2**20,params=sum(p.numel() for p in net.parameters()))
+    np.savez(tmp,z=z,ids=te,train=train,infer=elapsed,version=version,grad=t.stack(norms).mean().item(),**info,mem=t.cuda.max_memory_allocated()/2**20,params=sum(p.numel() for p in net.parameters()))
     tmp.replace(dest)
     print(dest.name,round(train,2),flush=True)
 if __name__=='__main__':
