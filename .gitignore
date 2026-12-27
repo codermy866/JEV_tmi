@@ -14,3 +14,13 @@ private*
 *.json
 .env*
 .venv/
+
+# Private training artifacts and acquisition files
+*.pth
+*.ckpt
+*.safetensors
+*.dcm
+*.tiff
+*.tif
+*.parquet
+*.pkl
