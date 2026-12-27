@@ -22,8 +22,8 @@ def load(m,seed,mode='all',tag='projectedA'):
  r=(w*v).sum((1,2))
  np.testing.assert_allclose(r+off,z,atol=5e-5,rtol=1e-5)
  return w,v,r,off
-def masks(k,kind,n=100,device='cuda'):
- gen=t.Generator(device=device).manual_seed(1827+k)
+def masks(k,kind,n=100,device='cuda',draw=0):
+ gen=t.Generator(device=device).manual_seed(1827+k+1000*draw)
  def rand():return t.rand((n,984,12,1),generator=gen,device=device)
  i=t.arange(10,device=device)
  if kind=='random':rank=t.rand((n,984,12,10),generator=gen,device=device)
