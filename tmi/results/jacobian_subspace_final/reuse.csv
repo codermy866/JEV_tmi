@@ -1,0 +1,85 @@
+tag,m,seed,source,auc,folds,checkpoint,prediction,protocol,scope
+projectedA,Clinical,17,47b569c,0.803986663538357,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,Clinical,29,47b569c,0.803986663538357,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,Clinical,43,47b569c,0.803986663538357,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,OCT,17,47b569c,0.7310728234350983,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,OCT,29,47b569c,0.7419807018144009,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,OCT,43,47b569c,0.7374092662361847,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,single modality
+projectedA,R0,17,47b569c,0.7925992986435758,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R0,29,47b569c,0.7872179688437198,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R0,43,47b569c,0.7972005152708141,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Uniform,17,47b569c,0.7968647427855073,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Uniform,29,47b569c,0.8035678566537602,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Uniform,43,47b569c,0.8083517014821198,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R10,17,47b569c,0.8349318770104144,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R10,29,47b569c,0.8346781700252348,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R10,43,47b569c,0.8401039115927992,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Weighted,17,47b569c,0.8411818163729798,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Weighted,29,47b569c,0.8432871741171397,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Weighted,43,47b569c,0.847511097143855,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R4,17,47b569c,0.8411446808043948,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R4,29,47b569c,0.847376119087315,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R4,43,47b569c,0.8501099658803982,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,FV05,17,47b569c,0.8405277029341269,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,FV05,29,47b569c,0.8417482355061081,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,FV05,43,47b569c,0.8456869927901431,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Half,17,ece118a,0.8448180800854651,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Half,29,ece118a,0.8481403188743112,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Half,43,ece118a,0.8499926740508428,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Batch,17,47b569c,0.8388768257759723,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Batch,29,47b569c,0.8316449050807847,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Batch,43,47b569c,0.8420902967685094,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Difference,17,47b569c,0.8426391359174097,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Difference,29,47b569c,0.8452359297949155,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Difference,43,47b569c,0.8483252261684309,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R3,17,47b569c,0.8364176808969868,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R3,29,47b569c,0.8324120638930232,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R3,43,47b569c,0.8398400625315393,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Entropy,17,47b569c,0.8029882937666921,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Entropy,29,47b569c,0.8073748344648362,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Entropy,43,47b569c,0.8117703135069027,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Smooth,17,47b569c,0.8087496565674336,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Smooth,29,47b569c,0.810944044588334,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,Smooth,43,47b569c,0.8125383275957796,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R9,17,47b569c,0.8219146096678,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R9,29,47b569c,0.8155125015944698,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R9,43,47b569c,0.8188687561135432,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R11,17,ece118a,0.8421475668882117,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R11,29,ece118a,0.8443819936113404,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R11,43,ece118a,0.8474764404484777,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R1,17,8c4b577,0.8066951941765842,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R1,29,8c4b577,0.8060565727948312,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R1,43,8c4b577,0.811218370625341,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R2,17,8c4b577,0.8390841975006978,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R2,29,8c4b577,0.8290571847152775,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R2,43,8c4b577,0.8333637384003115,5,predictions only,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R6,17,47b569c,0.8366422718861861,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R6,29,47b569c,0.8327479858058915,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+projectedA,R6,43,47b569c,0.8417237719202217,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R0,17,3d30136,0.783139237773862,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R0,29,3d30136,0.7984356388298505,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R0,43,3d30136,0.7982606223014178,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R10,17,3d30136,0.8243720669584704,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R10,29,3d30136,0.8273622611571151,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R10,43,3d30136,0.8189676549940531,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R4,17,3d30136,0.8277109040592887,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R4,29,3d30136,0.8255459222274222,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+jev,R4,43,3d30136,0.8219236206685695,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R0,17,3d30136,0.8114555315224518,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R0,29,3d30136,0.8238998301153394,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R0,43,3d30136,0.8268707872373706,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R10,17,3d30136,0.8272156414411628,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R10,29,3d30136,0.8275931933049753,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R10,43,3d30136,0.8269238770942703,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R4,17,3d30136,0.8243446863034064,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R4,29,3d30136,0.8273312088141754,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+visionfmB,R4,43,3d30136,0.8363758756305091,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R0,17,3d30136,0.7996421607854343,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R0,29,3d30136,0.7991468972642409,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R0,43,3d30136,0.7979172632169222,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R10,17,3d30136,0.8167833886376265,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R10,29,3d30136,0.8157004287000866,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R10,43,3d30136,0.8162407280949686,5,not needed,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R4,17,3d30136,0.8209166508825717,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R4,29,3d30136,0.8188733426880879,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed
+dinov2B,R4,43,3d30136,0.8182808567345592,5,replay for probe on projectedA,verified,LOCO AdamW 20/64 lr .00012 wd .02,fixed

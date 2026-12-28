@@ -1,0 +1,59 @@
+{
+  "base": "f8caf1e8f2e5e4d6b8cd64dc9434ce4670616a34",
+  "split": "9d9801838df38c02cb829676008dc8ad978dca39218d0c3cbfecf7a16e75a897",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "epochs": 20,
+  "batch": 64,
+  "adamw": [
+    0.00012,
+    0.02
+  ],
+  "round1": [
+    "R4",
+    "R3m",
+    "R5m",
+    "R8m",
+    "R9m",
+    "R6m"
+  ],
+  "round2": [
+    "b25",
+    "b50",
+    "R7m"
+  ],
+  "matching": "mean auxiliary/CE gradient norm over three shared initial batches, target R4 x 0.1",
+  "primary": "AUROC",
+  "mechanism": "mean absolute OCT logit shift in +normalized within gradient direction radius 0.1",
+  "radii": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "H": "mean positive NLL change at k5 128 shared draws",
+  "statistics": "10000 paired patients within center/class, equal hospitals, seed mean; Holm per family",
+  "comparisons": {
+    "effectiveness": [
+      "R0",
+      "Entropy",
+      "Smooth",
+      "R10",
+      "Weighted"
+    ],
+    "mechanism": [
+      "R3m",
+      "R5m",
+      "R6m",
+      "R8m",
+      "R9m",
+      "R7m",
+      "b25",
+      "b50"
+    ]
+  },
+  "limits": "90 + 45; exploratory only, no tuning",
+  "round2_gate": "complete beta intervention and per-epoch grouping only after verified first round"
+}
