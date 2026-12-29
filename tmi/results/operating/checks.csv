@@ -1,0 +1,12 @@
+check,value
+cohort,984.0
+unique_primary_signatures,975.0
+unique_all_signatures,1650.0
+outer_fits,330.0
+inner_fits,1320.0
+source_only_90_folds,195.0
+mask_replay_fits,15.0
+max_mask_replay_error,5.602161818885065e-07
+max_primary_replay_error,9.443488471205796e-07
+max_cross_replay_error,8.85721505028414e-07
+frame_contrast_error,4.76837158203125e-07
