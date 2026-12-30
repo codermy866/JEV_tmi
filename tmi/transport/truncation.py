@@ -25,6 +25,8 @@ def layout(path):
             seen.add(ptr)
             f.seek(ptr)
             k=struct.unpack(endian+'H',f.read(2))[0]
+            if k==0:
+                return 'empty_directory',len(seen)-1
             f.seek(k*12,1)
         return 'incomplete_directory',len(seen)
 
