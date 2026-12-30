@@ -1,0 +1,15 @@
+check,value
+new_fits,1125.0
+new_inner,900.0
+new_outer,225.0
+historical,450.0
+unique_signatures,1125.0
+historical_max_diff,8.537991869062012e-09
+source_locks,10.0
+threshold_rows,525.0
+inference_replays,30.0
+max_replay_error,0.0
+reverse_error,0.0
+supplementary_backbone_fits,90.0
+all_new_fits,1215.0
+refit_max_gradient,2.363520246184692e-08
