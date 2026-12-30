@@ -22,9 +22,11 @@ await_stage() {
 }
 await_stage fit0 jev_fit0
 await_stage fit1 jev_fit1
-python -u -m transport.predict source
-python -u -m transport.report internal
-await_stage pages jev_pages
+if [[ ! -e "$r/internal_report.ok" ]]; then
+    python -u -m transport.predict source
+    python -u -m transport.report internal
+fi
+await_stage pixels jev_pages
 await_stage hash jev_hash
 while [[ $(find "$r/features" -maxdepth 1 -type f -name '[0-9]*.npz' ! -name '*.tmp.npz' | wc -l) -lt 972 ]]; do
     if ! tmux has-session -t '=jev_encode_0' 2>/dev/null && ! tmux has-session -t '=jev_encode_1' 2>/dev/null; then
