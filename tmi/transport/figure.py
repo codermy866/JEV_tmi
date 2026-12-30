@@ -23,7 +23,7 @@ def main():
         ax.grid(axis='x',lw=.65,color='#E3EBF0')
         ax.set_axisbelow(True)
         ax.axvline(0,color='#708394',lw=.9,ls='--')
-    methods=['R4','Total','Drop','Linear','Shuffle','Uniform']
+    methods=['R4','Total','Drop','Linear','Shuffle','Uniform','clinical']
     for a,metric,title,caption in [
             (axes[0],'nll','A   概率损失差','负值有利于 Bound'),
             (axes[1],'auc','B   院内排序差','正值有利于 Bound')]:
