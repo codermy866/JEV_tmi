@@ -38,3 +38,5 @@ python -m count_study.plot
 eligibility 仅读取历史审计和匿名键计数。scale 是看到两院分数间隔改变后新增的描述性反例检查，不用于修改候选。各医院对和种子内，分别求两院两类四个层的分数方差的平均值再开方，作为共同尺度。norm_abs 是绝对中点差除以该尺度，norm_gap 是两院类间差均值除以该尺度。两者在对整对患者做相同正仿射变换时不变。gap_matched_abs 另用单个比例匹配各方法的总体平均类间差至 Total 水平，只用于诊断。location_decomposition 按中点差的平方展开全分数、OCT、基础项和交叉项，交叉项为两分量有符号差乘积均值的两倍。
 
 gates 复核策略、预设门槛和汇总表字段，保留未通过项。通过任何单项都不构成独立临床证据。plot 只读取脱敏表，使用 Matplotlib 和 Noto CJK 字体。拟合的原始时长和硬件编号仅供工作量审计。
+
+外层汇总后执行 `python -m count_study.influence` 可生成 center_influence 和 outer_variance，再运行 gates 复核。前者固定原有预测，只计算五院均值对各院的依赖，不做重新训练或删院选择。后者按种子展开院间类平衡中点的总体方差，cross_term 等于两倍协方差。它和同一个模型下的医院对均方差计算单位不同。二者均为事后诊断，不增加成功判据。
