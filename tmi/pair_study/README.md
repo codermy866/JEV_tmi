@@ -23,6 +23,7 @@ tmux new-session -d -s jev_pair_report 'bash pair_study/finish.sh >>private/pair
 ```bash
 python -m pair_study.verify all
 CUDA_VISIBLE_DEVICES=1 python -m pair_study.numerical
+python -m pair_study.component_ci
 for p in common internal external; do python -m pair_study.precision "$p"; done
 python -m pair_study.overview
 python -m pair_study.figure
