@@ -12,7 +12,7 @@ from .pixels import P,inventory
 def run():
     os.umask(0o077)
     t.set_num_threads(1)
-    out=P/'encoded'
+    out=P/'encoded40'
     out.mkdir(exist_ok=True)
     ref=np.load('private/projectedA.npy',mmap_mode='r')
     print(time.ctime(),t.cuda.get_device_name(),t.cuda.mem_get_info())
@@ -33,7 +33,12 @@ def run():
             assert sites.tolist()==[j for j,*_ in stacks]
             if not dest.exists():
                 x=np.concatenate([d['png'],d['x']]).reshape(-1,224,224,3)
-                u,v=encode(net,x).reshape(2,len(sites),10,5120)
+                # BF16 GEMM dispatch can change for a partial batch. Match the
+                # original 40-image layout for BOTH formats, discarding padding.
+                n=len(x)
+                if n%40:
+                    x=np.concatenate((x,np.repeat(x[-1:],40-n%40,axis=0)))
+                u,v=encode(net,x)[:n].reshape(2,len(sites),10,5120)
                 assert np.isfinite(v).all()
                 np.testing.assert_allclose(u,ref[i,sites],rtol=1e-5,atol=1e-5)
                 err=abs(u-ref[i,sites]).max()
