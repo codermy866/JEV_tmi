@@ -40,7 +40,10 @@ def overview():
     write(ext.groupby(["method","center","subset"]).mean(numeric_only=True)
           .drop(columns="seed").reset_index(),"subsets")
     ci=combined("ci")
-    for k in ["auc","nll","se","sp"]:
+    extra=combined("ap_ece")
+    write(extra, "ap_ece")
+    ci=pd.concat([ci,extra[extra.kind=="value"].drop(columns="kind")],ignore_index=True)
+    for k in ["auc","nll","se","sp","ap","ece"]:
         for col in ["low","high"]:
             t=ci[ci.metric==k][["protocol","method",col]].rename(columns={col:k+"_"+col})
             s=s.merge(t,on=["protocol","method"],validate="one_to_one")

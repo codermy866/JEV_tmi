@@ -18,11 +18,12 @@ bash pair_study/assist.sh
 tmux new-session -d -s jev_pair_report 'bash pair_study/finish.sh >>private/pair_v1/logs/report 2>&1'
 ```
 
-主进程 jev_pair_0 和 jev_pair_1 用划分、种子和方法的索引奇偶分配任务。辅助进程反向处理，不更改训练逻辑。主进程遇到已完成任务先验证输入签名、患者索引和有限性。若中断，仅重启退出的进程。统计入口在共同协议的 384 次拟合后运行三院评估，等待原模态的另 360 次拟合后汇总。监控私有目录下的 logs，检查 verification.ok。以下步骤在拟合与统计后执行。
+主进程 jev_pair_0 和 jev_pair_1 用划分、种子和方法的索引奇偶分配任务。辅助进程反向处理，不更改训练逻辑。主进程遇到已完成任务先验证输入签名、患者索引和有限性。若中断，仅重启退出的进程。另有可选的 balance.py 仅用于本次两卡速度不同、反向辅助进程已释放一张卡后的中段任务调度，无需用它复现。统计入口在共同协议的 384 次拟合后运行三院评估，等待原模态的另 360 次拟合后汇总。监控私有目录下的 logs，检查 verification.ok。以下步骤在拟合与统计后执行。
 
 ```bash
 python -m pair_study.verify all
 CUDA_VISIBLE_DEVICES=1 python -m pair_study.numerical
+for p in common internal external; do python -m pair_study.precision "$p"; done
 python -m pair_study.overview
 python -m pair_study.figure
 ```
