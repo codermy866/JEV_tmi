@@ -1,0 +1,3 @@
+subset,candidates,readable,stacks,pages,diagonal_hits,mean_correlation,min_correlation,mean_rgb_mae,max_png_cache_error
+strict,1240,1240,1240,12400,12397,0.99980485,0.9994649,0.70734626,3.814697265625e-06
+valid,1240,1240,1240,12400,12397,0.99980485,0.9994649,0.70734626,3.814697265625e-06
